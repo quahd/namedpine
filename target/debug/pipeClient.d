@@ -1,0 +1,1 @@
+D:\Cmc\ thực\ tập\Giai\ đoạn\ 2\pipeClient\target\debug\pipeClient.exe: D:\Cmc\ thực\ tập\Giai\ đoạn\ 2\pipeClient\src\build_name_pipe.rs D:\Cmc\ thực\ tập\Giai\ đoạn\ 2\pipeClient\src\convert2utf16.rs D:\Cmc\ thực\ tập\Giai\ đoạn\ 2\pipeClient\src\lib.rs D:\Cmc\ thực\ tập\Giai\ đoạn\ 2\pipeClient\src\main.rs
