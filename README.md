@@ -1,1 +1,1 @@
-# namedpine
+# namedpine client
